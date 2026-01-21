@@ -1,0 +1,7 @@
+*.o
+*.bin
+micro_computer_emulator
+.DS_Store
+c_basic.map
+c_basic_intermediate.s
+c_basic.s
